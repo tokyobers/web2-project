@@ -1,0 +1,253 @@
+@media (min-width: 320px) and (max-width: 991px) {
+  .paddingforheader {
+    margin-top: 200px;
+  }
+  .middle-side-mobile-tablet {
+    width: 100%;
+    height: 177px;
+    top: 0px;
+    background-color: rgb(242, 243, 245);
+    z-index: 3;
+    left: 0;
+    position: fixed;
+    display: block;
+
+    border-bottom: 1px solid #e0e0e0;
+  }
+  .bottom-side {
+    display: none;
+  }
+
+  .left-side {
+    display: none;
+  }
+  .right-side {
+    display: none;
+  }
+  .bottom-side-phone-tablet-full-box {
+    width: 100%;
+    height: 84px;
+    padding-left: 5px;
+    padding-right: 5px;
+    align-items: start;
+    display: flex;
+    z-index: 5;
+    position: relative;
+    flex-flow: row nowrap;
+  }
+  .inside-box-bottom-side-phone-teblet {
+    width: 100%;
+    height: 75px;
+    overflow: hidden;
+    position: relative;
+    display: block;
+  }
+  .top-bottom-side-phone-teblet {
+    width: 100%;
+    height: 40px;
+    padding: 0 15px;
+  }
+  .inside-box-top-bottom-side-phone-teblet {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: row nowrap;
+    gap: 15px;
+  }
+  .right-inside-box-top-bottom-side-phone-teblet {
+    max-width: 100%;
+    height: 40px;
+    flex: 1;
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 9999px;
+    display: flex;
+    border: 1px solid #e0e0e2;
+  }
+  .left-inside-box-top-bottom-side-phone-teblet {
+    padding: 12px;
+    background-color: #fff;
+    border: 1px solid #e0e0e2;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 40px;
+    position: relative;
+  }
+  .search-box-bottom-side-phone-teblet {
+    width: 100%;
+    height: 40px;
+    padding-left: 12px;
+    padding-right: 12px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    flex-flow: row nowrap;
+  }
+  .search-icon-mobile-teblet svg {
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+    font-weight: normal;
+    color: rgb(161, 163, 168);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  .search-text-full-box {
+    overflow: hidden;
+    padding-left: 8px;
+    padding-right: 8px;
+    flex-grow: 1;
+    height: 40px;
+    position: relative;
+    width: 809px;
+    /* background-color: blueviolet; */
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 2.15;
+    display: flex;
+    align-items: end;
+  }
+  .text-box {
+    gap: 4px;
+    align-items: start;
+    display: flex;
+    width: 200px;
+    height: 35px;
+  }
+  .jostojodar {
+    font-size: 14px;
+    height: 40px;
+    /* font-weight: 700;
+    line-height: 2.15; */
+    opacity: 0.7;
+    color: rgb(129, 133, 139);
+  }
+  .digikala-svg {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    flex-flow: row nowrap;
+  }
+  .digikala-svg img {
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+    object-fit: contain;
+    width: 61px;
+    height: 16px;
+  }
+  .camera-icon {
+    font-size: 24px;
+    font-weight: normal;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+  .bottom-bottom-side-phone-teblet {
+    width: 100%;
+    height: 32px;
+    position: relative;
+    display: block;
+  }
+  .inside-bottom-bottom-side-phone-teblet {
+    position: relative;
+    margin-top: 6px;
+    padding: 4px 15px;
+    gap: 4px;
+    align-items: center;
+    display: flex;
+  }
+  .items-location {
+    width: 140px;
+    height: 24px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    line-height: 15px;
+    font-size: 12px;
+    margin-right: 4px;
+  }
+  .items-location p {
+    color: rgb(147, 76, 14);
+    flex-shrink: 0;
+  }
+  .items-location > img {
+    flex-shrink: 0;
+  }
+  /* کانتینر */
+  .countainer-header {
+    width: 100%;
+    height: 82px;
+    overflow: hidden;
+    padding: 8px 0px;
+  }
+  .countainer-header .swiper-slide {
+    width: 68px !important;
+    min-width: 68px;
+    flex-shrink: 0;
+  }
+  .countainer-header .little-topbox-product {
+    height: 66px;
+    width: auto;
+    min-width: 68px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    overflow: hidden;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+  }
+
+  .countainer-header .little-topbox-product a {
+    width: 68px;
+    height: 66px;
+    max-width: 68px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    /* padding: 8px; */
+  }
+  .countainer-header .little-topbox-product img {
+    width: 68px;
+    height: 34px;
+    margin: 0 auto;
+    object-fit: contain;
+    padding-bottom: 3px;
+    padding-top: 3px;
+  }
+  .countainer-header .little-topbox-product span {
+    width: 68px;
+    height: 24px;
+    color: black;
+    padding-bottom: 8px;
+    font-size: 11px;
+  }
+  .digikala-product {
+    background-color: rgb(228, 1, 56);
+  }
+  .digikala-product span {
+    color: white !important;
+  }
+  .desktop-top-banner {
+    display: none;
+  }
+  .bottom-side {
+    display: none;
+  }
+  .desktop-footer {
+    display: none;
+  }
+  .desktop-top-banner {
+    display: none;
+  }
+}

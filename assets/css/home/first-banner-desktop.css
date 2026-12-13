@@ -1,0 +1,31 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+  main {
+    width: 100% !important;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    flex-direction: column;
+  }
+.top-banner{
+    width: 100% !important;
+     overflow: hidden;
+    height: 400px !important;
+    background-color: white !important;
+
+  }
+  .top-banner .swiper-slide{
+    padding-left: 6px;
+    width: 100% !important;
+     overflow: hidden;
+    height: 400px !important;
+    background-color: white !important;
+
+  }
+
+.top-banner .swiper-slide img {
+  width: 100%;
+  display: block;
+  object-fit: cover  !important;
+}
+}

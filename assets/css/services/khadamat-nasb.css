@@ -1,0 +1,73 @@
+.khadamat-nasb {
+  width: 100%;
+  height: 200px;
+  padding-top: 15px;
+  padding-bottom: 16px;
+  display: flex;
+  gap: 5px;
+  flex-flow: column nowrap;
+}
+.title-khadamat {
+  width: 100%;
+  height: 24px;
+  padding: 0px 16px;
+  overflow: hidden;
+}
+.title-khadamat span {
+  width: 100%;
+  height: 100%;
+  font-size: 12.8px;
+  font-weight: 600;
+  line-height: 180%;
+  overflow: hidden;
+}
+.container-khadamat {
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+}
+.khadamat-swiper {
+  padding: 8px 16px !important;
+}
+.khadamat-swiper .swiper-slide {
+  width: auto;
+}
+.card-khadamat {
+  height: fit-content;
+  border-radius: 8px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+.card-khadamat a {
+  width: 92px;
+  height: 128px;
+  padding: 4px;
+  background-color: #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  gap: 4px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+.card-khadamat span {
+  color: #0c0c0c;
+  text-align: center;
+  margin-top: 2px;
+  z-index: 1;
+  font-size: 8.8px;
+  font-weight: 600;
+  overflow: hidden;
+}
+.card-khadamat a > div {
+  width: 84px;
+  height: 103px;
+}
+.card-khadamat a > div > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}

@@ -1,0 +1,73 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+  .dastebandi {
+    width: 100%;
+    max-width: 1336px;
+    height: 357.8px;
+    margin: 24px 0px auto;
+    display: flex;
+    align-items: center;
+    flex-flow: column nowrap;
+  }
+  .full-box-dastebandi {
+    width: 100%;
+    height: 69.8px;
+    display: flex;
+    justify-content: center;
+        padding: 0 16px;
+
+  }
+  .dastebandi-top-inside {
+    width: 100%;
+    min-height: 69.8px;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+  }
+  .full-box-dastebandi span {
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 180%;
+  }
+  .dastebandi-swiper .swiper-slide {
+    width: auto !important;  
+
+  }
+  .products-dastebandi {
+    width: 100%;
+    height: 288px;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+  }
+  .card-dastebandi-column {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: 24px;
+  }
+  .item {
+    width: max-content;
+    height: 140px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 5px;
+  }
+  .item img {
+    width: 100px;
+    height: 100px;
+    line-height: 0;
+    object-fit: contain;
+  }
+  .item p {
+    width: auto;
+    height: 36px;
+    font-size: 12px;
+    color: #0c0c0c;
+    line-height: 21.6px;
+    text-align: center;
+  }
+}

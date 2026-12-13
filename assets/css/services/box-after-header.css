@@ -1,0 +1,126 @@
+.box-after-header {
+  width: 100%;
+  min-height: 217.59px;
+  display: flex;
+  gap: 12px;
+  flex-flow: column nowrap;
+}
+.inbox-after-header {
+  width: 100%;
+  min-height: 217.59px;
+  padding-top: 16px;
+  padding-bottom: 8px;
+  display: flex;
+  gap: 12px;
+  flex-flow: column nowrap;
+}
+.top-items {
+  width: 100%;
+  min-height: 85.59px;
+  display: flex;
+  gap: 8px;
+  /* overflow-x: hidden; */
+}
+.top-items a {
+  width: 33%;
+  min-height: 85.59px;
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+.row1 {
+  width: 100%;
+  min-height: 85.59px;
+  padding: 8px 0px;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column nowrap;
+  
+}
+.row1 div {
+  /* width: 44px;
+  min-height: 44px; */
+  width: 60%;
+  max-width: 44px;
+  min-height: 0;
+  line-height: 0;
+}
+.row1 div img {
+  width: 100%;
+  min-height: 100%;
+  object-fit: contain;
+}
+.row1 span {
+  width: 100%;
+  min-height: 21.59px;
+  font-size: 12px;
+  line-height: 21.6px;
+  color: #212121;
+  padding: 0px 8px;
+  text-align: center;
+  overflow: hidden;
+}
+.digital {
+  width: 51px;
+  min-height: 20px;
+  background-color: rgb(235, 53, 89);
+  color: rgb(255, 255, 255);
+  font-size: 10px;
+  line-height: 2.17;
+  padding: 0px 8px;
+  border-radius: 9999px;
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  
+}
+.bottom-items {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  min-height: 96px;
+  overflow-x: hidden;
+}
+.bottom-items a {
+  display: flex;
+  flex: 1;
+  width: 25%;
+  min-height: 96px;
+}
+.row2 {
+  width: 100%;
+  min-height: 96px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+}
+.row2 div {
+  width: 25%;
+  min-width: 72px;
+  min-height: 0;
+  padding: 8px;
+  line-height: 0;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+}
+.row2 div img {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  object-fit: contain;
+}
+.row2 span {
+ width: 100%;
+  min-height: 24px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 21.6px;
+  color: #000;
+  text-align: center;
+  overflow: hidden;
+}

@@ -1,0 +1,118 @@
+.por-forosh-tarinha {
+  width: 100%;
+  height: 315.2px;
+}
+.top-box-porforosh {
+  width: auto;
+  height: 69.2px;
+  padding-bottom: 12px;
+  display: flex;
+  justify-content: start;
+}
+.top-side-porforosh {
+  width: 119px;
+  height: 25.2px;
+  display: flex;
+  gap: 2px;
+  flex-flow: row nowrap;
+  margin: 20px 16px 12px 16px;
+}
+
+.porforosh-svg {
+  display: flex;
+  margin-left: 6px;
+}
+.top-side-porforosh h5 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 25.2px;
+  color: #0c0c0c;
+  flex: 1;
+  display: flex;
+}
+/* .swiper-wrapper {
+  padding-right: 20px;
+} */
+.porforosh .swiper-slide{
+  width: 60% !important;
+}
+.porforosh .swiper-slide .column1{
+  padding-right: 15px;
+}
+.porforosh .swiper-slide .column5{
+  padding-left: 20px;
+}
+
+.card-porforosh-column {
+  height: fit-content;
+  width: 100%;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: start;
+  flex-shrink: 0;
+}
+.poforosh-item {
+  width: 100%;
+  height: 74px;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #e0e0e2;
+  padding-left: 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+.poforosh-item img {
+  object-fit: contain;
+  width: 72px;
+  height: 72px;
+  min-width: 72px;
+  line-height: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+.text-porforosh {
+  width: auto;
+  height: 72px;
+  display: flex;
+  justify-content: center;
+  flex-flow: column nowrap;
+  flex-grow: 1;
+  position: relative;
+}
+.text-porforosh p {
+  height: 48.03px;
+  width: auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: start;
+  align-items: start;
+  flex-flow: row nowrap;
+  padding-right: 10px;
+}
+.text-porforosh .first-span {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 2.1;
+  color: white;
+  background-color: #ef4056;
+  border-radius: 9999px;
+  margin-left: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.text-porforosh .second-span {
+  height: 39.86px;
+  width: auto;
+  font-size: 11px;
+  line-height: 2.17;
+  color: #3f4064;
+  text-align: start;
+}

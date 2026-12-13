@@ -1,0 +1,62 @@
+.hot-from-services {
+  width: 100%;
+  height: 285px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 12px;
+  
+}
+.inbox-hot-from-services {
+  width: 100%;
+  min-height: 24px;
+  padding-top: 8px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 12px;
+}
+.title-hot {
+  width: 100%;
+  min-height: 24px;
+  padding: 0px 16px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-flow: row nowrap;
+  overflow: hidden;
+}
+.title-hot span {
+  width: 100%;
+  height: 100%;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 180%;
+}
+/* کانتینر */
+.container-hot {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+.swiper-container-hot {
+  padding: 8px 16px 0 !important;
+  height: 220px;
+}
+.container-hot .swiper-slide {
+  width: 140px !important;
+  min-width: 140px;
+  flex-shrink: 0;
+}
+.hot-products {
+  height: 204px;
+  min-width: 140px;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+.hot-products img {
+  width: 140px;
+  height: 204px;
+}

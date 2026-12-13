@@ -1,0 +1,135 @@
+.kindness {
+  width: 100%;
+  padding-top: 8px;
+  padding-bottom: 16px;
+}
+.container-kind {
+  width: 100%;
+  position: relative;
+}
+.kind-swiper .swiper-wrapper {
+  width: 100%;
+}
+.kind-swiper {
+  padding: 0 16px !important;
+}
+.kind-swiper .swiper-slide {
+  width: 100%;
+  max-width: 384px;
+}
+.kind-card {
+  width: 100%;
+  min-height: 292px;
+  background-color: rgb(237, 251, 248);
+  padding-bottom: 16px;
+  padding-top: 16px;
+  border-radius: 8px;
+  margin-top: 32px;
+  position: relative;
+  flex-shrink: 0;
+}
+.top-svg {
+  width: 100%;
+  min-height: 98px;
+  line-height: 0;
+  margin-top: -52px;
+}
+.top-svg img {
+  object-fit: contain;
+  width: 100%;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.top-img {
+  width: 90px;
+  height: 90px;
+  line-height: 0;
+  position: absolute;
+  left: calc(50% - 45px);
+  top: -32px;
+}
+.top-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.kind-card .row2-kind {
+  height: fit-content;
+  padding: 0 16px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 4px;
+}
+.kind-card .row2-kind span {
+  height: fit-content;
+  font-size: 14px;
+  color: black;
+  line-height: 25.2px;
+  text-align: center;
+}
+.kind-card .row2-kind p {
+  font-size: 12px;
+  color: #62666d;
+  line-height: 21.6px;
+  text-align: center;
+}
+.row3-kind {
+  width: 100%;
+  overflow: hidden;
+  height: fit-content;
+  padding: 8px 16px;
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 8px;
+}
+.row3-kind .item-box {
+  width: 25%;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.row3-kind .item-box button {
+  width: 100%;
+  height: 64px;
+  border: none;
+  background-color: rgb(237, 251, 248);
+}
+.row3-kind .item-box button .inside-items {
+  display: flex;
+  gap: 4px;
+  justify-content: space-between;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+.inside-items span {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 17.5px;
+  color: #424750;
+}
+.inside-items p {
+  font-size: 11px;
+  line-height: 17.5px;
+  color: #81858b;
+}
+.row4-kind {
+  height: 56px;
+  padding: 16px 16px 0 16px;
+}
+.row4-kind button {
+  width: 98%;
+  border: none;
+  height: 40px;
+  padding: 4px;
+  border-radius: 8px;
+  background-color: rgb(5, 150, 117);
+}
+.row4-kind button span {
+  font-size: 14px;
+  font-weight: 17.5px;
+  color: white;
+  text-align: center;
+}

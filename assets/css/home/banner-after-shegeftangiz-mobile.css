@@ -1,0 +1,116 @@
+  .banner-after-shegeftangiz {
+    height: 240px;
+    gap: 8px;
+    display: flex;
+    margin: 20px 16px 0px 16px;
+    flex-flow: column nowrap;
+  }
+  .two-top {
+    width: 100%;
+    height: 116px;
+    display: flex;
+    gap: 8px;
+    flex-flow: row nowrap;
+  }
+  .first-one {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .photo1 {
+    border-radius: 8px;
+    width: 100%;
+    height: 116px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+  .photo1 img {
+    width: 100%;
+    height: 116px;
+    display: inline-block;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #0c0c0c12;
+  }
+  .second-one {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .photo2 {
+    border-radius: 8px;
+    width: 100%;
+    height: 116px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+  .photo2 img {
+    width: 100%;
+    height: 116px;
+    display: inline-block;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #0c0c0c12;
+  }
+  .two-bottom {
+    gap: 8px;
+    display: flex;
+    flex-flow: row nowrap;
+    width: 100%;
+    height: 116px;
+  }
+  .third-one {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .photo3 {
+    border-radius: 8px;
+    width: 100%;
+    height: 116px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+  .photo3 img {
+    width: 100%;
+    height: 116px;
+    display: inline-block;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #0c0c0c12;
+  }
+  .forth-one {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .photo4 {
+    border-radius: 8px;
+    width: 100%;
+    height: 116px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+  .photo4 img {
+    width: 100%;
+    height: 116px;
+    display: inline-block;
+    overflow: hidden;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #0c0c0c12;
+  }
+.banner-after-shegeftangiz-desktop{
+display: none;
+}

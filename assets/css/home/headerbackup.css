@@ -1,0 +1,643 @@
+  .dastebandi-bottom-side {
+    background-color: #fff;
+    overflow-y: hidden;
+    overflow-x: auto;
+    gap: 16px;
+    display: flex;
+    justify-content: start;
+    flex-flow: row nowrap;
+    padding-right: 16px;
+    width: 100%;
+    height: 236px;
+  }
+  .column1 {
+    width: 72px;
+    height: 100%;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column1 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column1 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column1 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column1{
+    overflow: hidden;
+    width: 27px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column1 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column1 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column1 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column1{
+    overflow: hidden;
+    width: 34px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column2 */
+  .column2 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column2 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column2 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column2 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column2{
+    overflow: hidden;
+    width: 59px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column2 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column2 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column2 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column2{
+    overflow: hidden;
+    width: 68px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column3 */
+  .column3 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column3 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column3 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column3 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column3{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column3 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column3 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column3 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column3{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column4 */
+  .column4 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column4 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column4 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column4 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column4{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column4 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column4 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column4 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column4{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column5 */
+  .column5 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column5 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column5 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column5 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column5{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column5 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column5 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column5 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column5{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column6 */
+  .column6 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column6 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column6 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column6 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column6{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column6 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column6 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column6 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column6{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column7 */
+  .column7 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column7 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column7 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column7 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column7{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column7 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column7 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column7 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column7{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column8 */
+  .column8 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column8 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column8 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column8 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column8{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column8 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column8 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column8 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column8{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+/* column9 */
+  .column9 {
+    width: 72px;
+    height: 236px;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column nowrap;
+    flex: 1;
+  }
+  .item1-column9 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo1-column9 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo1-column9 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text1-column9{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+  /* item2 */
+    .item2-column9 {
+    width: 100%;
+    height: 112px;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+  }
+  .photo2-column9 {
+    width: 72px;
+    height: 72px;
+    line-height: 0;
+    margin-bottom: 4px;
+  }
+  .photo2-column9 img {
+    object-fit: contain;
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    overflow: hidden;
+  }
+  .text2-column9{
+    overflow: hidden;
+    width: 71px;
+    height: 36px;
+    font-size: 10px;
+    line-height: 18px;
+    color: black;
+    text-align: center;
+  }
+
+

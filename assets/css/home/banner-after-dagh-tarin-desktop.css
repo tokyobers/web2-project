@@ -1,0 +1,67 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+  .banner-after-dagh-tarin {
+    width: 98%;
+    min-width: 1336px;
+    height: 400px;
+    gap: 8px;
+    display: flex;
+    margin: 20px 16px 0px 16px;
+    flex-flow: column nowrap;
+  }
+  .banner-after-dagh-tarin div {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 8px;
+    flex-flow: row nowrap;
+  }
+  .banner-after-dagh-tarin div a {
+    border-radius: 8px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+  }
+  .banner-after-dagh-tarin div a img {
+    height: 100%;
+    display: inline-block;
+    overflow: hidden;
+    object-fit: contain;
+    border-radius: 8px;
+    border: none;
+  }
+  .moshahede-bishtar {
+    width: 100%;
+    height: 71.59px;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+  }
+  .moshahede-bishtar button {
+    width: 109px;
+    height: 39.59px;
+    border: 1px solid #fff;
+    padding: 8px 16px;
+    overflow: hidden;
+    align-items: center;
+    display: flex;
+    background-color: rgb(240, 240, 241);
+    border-radius: 8px;
+  }
+  .moshahede-bishtar-text {
+    width: 74.56px;
+    height: 21.59px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+  }
+  .moshahede-bishtar-text p {
+    color: #3f4064;
+    font-size: 12px;
+    line-height: 180%;
+    font-weight: 600;
+  }
+}

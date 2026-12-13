@@ -1,0 +1,16 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+    main {
+        width: auto;
+        height:fit-content;
+        margin: 16px;
+        /* background-color: pink; */
+    }
+}
+@media (min-width: 577px) and (max-width: 992px) {
+    main {
+        width: auto;
+        height:auto;
+        margin: 16px;
+        /* background-color: pink; */
+    }
+}

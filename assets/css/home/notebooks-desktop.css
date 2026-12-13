@@ -1,0 +1,172 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+  .padding-full-box-notebook {
+    padding: 0 16px;
+    width: 100%;
+    height: 386.95px;
+    margin-bottom: 24px;
+  }
+
+  .notebook {
+    width: 100%;
+    height: 386.95px;
+    margin-top: 24px;
+    max-width: 1336px;
+    border: 1px solid #e0e0e2;
+    border-radius: 16px;
+    padding-bottom: 24px;
+    margin: 30px auto;
+    box-shadow: 0 2px 8px -2px #0000000a, 0 1px 2px -1px #0000000a;
+
+  }
+
+  .top-box-notebook {
+    width: auto;
+    height: 84.95px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2px;
+    padding: 16px 24px;
+    margin: 0;
+  }
+
+  .top-side-notebook {
+    height: 25.8px;
+    display: flex;
+    flex-flow: row nowrap;
+  }
+
+  .top-side-notebook h5 {
+    width: 90%;
+    height: 25.2px;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 25.2px;
+    color: #0c0c0c;
+  }
+
+  .top-side-notebook a {
+    width: auto;
+    height: 39.59px;
+    display: flex;
+    gap: 6px;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    padding: 8px 16px 8px 8px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+  }
+
+  .bottom-side-notebook {
+    font-size: 14px;
+    width: 80%;
+  }
+
+  .products-notebook {
+    width: 100%;
+    height: 276px;
+    overflow: hidden;
+  }
+
+  .products-notebook .swiper-slide {
+    width: 164px !important;
+    min-width: 164px;
+    flex-shrink: 0;
+  }
+
+  .products-notebook .card-books {
+    height: 276px;
+    width: auto;
+    max-width: 164px;
+    min-width: 164px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e2;
+  }
+
+  .products-notebook .card-books a {
+    height: 276px;
+    width: auto;
+    min-width: 164px;
+    display: flex;
+    flex-flow: column nowrap;
+    color: black;
+    justify-content: center;
+    border-radius: 8px;
+    overflow: hidden;
+    border: none;
+  }
+
+  .products-notebook .card-books img {
+    width: 164px;
+    height: 164px;
+    margin: 0 auto;
+    background-color: #fff;
+  }
+
+  .products-notebook .text-product {
+    width: 164px;
+    height: 110px;
+    padding-top: 4px !important;
+    padding: 8px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 4px;
+    justify-content: space-between;
+    align-items: start;
+  }
+
+  .products-notebook .text-product p {
+    height: 50px;
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 25.2px;
+    font-weight: 400;
+    color: #424750;
+    text-align: start;
+  }
+
+  .products-notebook .box-discount-product {
+    width: 100%;
+    height: 44px;
+    padding-top: 2px;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: end;
+    align-items: end;
+  }
+
+  .products-notebook .topside-price-discount-product span {
+    font-size: 12px;
+    padding-top: 2px;
+  }
+
+  .products-notebook .topside-price-discount-product del {
+    width: auto;
+    height: 16px;
+    text-decoration: line-through !important;
+    color: #c0c2c5;
+    margin-left: 4px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .products-notebook .off-price-product {
+    padding-top: 3px;
+    gap: 2px;
+  }
+
+  .products-notebook .off-price-product span {
+    height: auto;
+    font-size: 19px;
+    color: #23254e;
+    font-weight: 600;
+    line-height: 24px !important;
+  }
+}

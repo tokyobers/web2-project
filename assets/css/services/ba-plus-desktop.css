@@ -1,0 +1,65 @@
+@media (min-width: 992px) {
+  .ba-plus {
+    width: 100%;
+    min-height: 100px;
+  }
+
+  .inbox-ba-plus {
+    width: 100%;
+    min-height: 100px;
+    padding: 8px 40px 16px;
+    box-sizing: border-box;
+  }
+
+  .inbox-ba-plus a {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+  }
+
+  .inbox-ba-plus a > div {
+    min-height: 49px;
+    gap: 14px;
+  }
+
+  .inbox-ba-plus a > div > img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  .textside {
+    min-height: 49px;
+  }
+
+  .main-text-box {
+    min-height: 49px;
+    gap: 5px;
+  }
+
+  .text-body1 {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .text-body2 {
+    font-size: 13px;
+    line-height: 22px;
+  }
+
+  .shop {
+    gap: 6px;
+  }
+
+  .shop-text {
+    font-size: 14px;
+  }
+
+  .shop img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+  }
+}

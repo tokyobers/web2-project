@@ -1,0 +1,60 @@
+@media (min-width: 992px) {
+  .hot-from-services {
+    width: 100%;
+    height: 345px;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .inbox-hot-from-services {
+    width: 100%;
+    padding-top: 10px;
+  }
+
+  .title-hot {
+    width: 100%;
+    padding: 0 30px;
+    justify-content: start;
+    text-align: right;
+  }
+
+  .title-hot span {
+    font-size: 18px;
+  }
+
+  .container-hot {
+    width: 100%;
+    height: 275px;
+  }
+
+  .swiper-container-hot {
+    width: 100%;
+    height: 275px;
+    padding: 8px 30px 0 !important;
+  }
+
+  .container-hot .swiper-slide {
+    width: 190px !important;
+    min-width: 190px;
+    height: 250px;
+    flex-shrink: 0;
+  }
+  .swiper-container-hot .swiper-wrapper {
+    justify-content: center;
+  }
+
+  .hot-products {
+    width: 100%;
+    height: 240px;
+    min-width: 190px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+  }
+
+  .hot-products img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

@@ -1,0 +1,99 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+  .padding-full-box-daghtarin {
+    padding: 0 16px;
+    width: 100%;
+    height: 404.2px;
+    margin-bottom: 24px;
+  }
+
+  .dagh-tarin-chand-roz-gozashte {
+    width: 100%;
+    height: 404.2px;
+    margin-top: 24px;
+    max-width: 1336px;
+    border: 1px solid #e0e0e2;
+    border-radius: 16px;
+    margin: 30px auto;
+    box-shadow: 0 2px 8px -2px #0000000a, 0 1px 2px -1px #0000000a;
+
+  }
+
+  .top-box-daghtarin {
+    width: auto;
+    height: 82.2px;
+    margin: 0 8px;
+    padding: 4px 0 12px 0;
+    display: flex;
+    justify-content: start;
+  }
+
+  .top-side-daghtarin {
+    width: 100%;
+    height: 66.2px;
+    padding: 16px 24px;
+    margin: 0;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .daghtarin-svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .top-side-daghtarin h5 {
+    width: 70%;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 34.2px;
+    color: #0c0c0c;
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  .daghtarin .swiper-slide {
+    width: 25% !important;
+  }
+
+  .card-daghtarin-column {
+    width: 301.5px;
+    height: 312px;
+    margin-left: 16px;
+  }
+
+  .daghtarin-item {
+    width: 100%;
+    height: 88px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    padding-left: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+
+  .daghtarin-item img {
+    object-fit: contain;
+    width: 88px;
+    height: 88px;
+    min-width: 88px;
+    overflow: hidden;
+    background-color: #ffffff;
+  }
+
+  .text-daghtarin {
+    width: auto;
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    flex-flow: column nowrap;
+    flex-grow: 1;
+    position: relative;
+  }
+
+}

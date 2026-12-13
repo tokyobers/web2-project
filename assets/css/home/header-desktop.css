@@ -1,0 +1,605 @@
+/* هدر تاپ ساید */
+@media (min-width: 993px) and (max-width: 2000px) {
+
+  /* desktop-size */
+  header {
+    width: 100%;
+    height: 168px;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.07);
+  }
+
+  .desktop-top-banner {
+    width: 100%;
+    height: 60px;
+    display: block !important;
+  }
+
+  .desktop-top-banner a {
+    width: 100%;
+    height: 60px;
+  }
+
+  .desktop-top-banner a img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* هدر میدل ساید */
+  .middle-side {
+    background-color: #fff !important;
+    border-bottom: none !important;
+    width: 100%;
+    height: 68px;
+    padding: 12px 0;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+  }
+
+  .middle-side .right-side {
+    width: 70%;
+    height: 44px;
+    padding: 0 16px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: right;
+    align-items: center;
+    flex: 1;
+    gap: 20px;
+  }
+
+  .middle-side .right-side .search-box {
+    width: 500px;
+    height: 44px;
+    background-color: #f0f0f1;
+    padding: 0 16px;
+    border-radius: 9999px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: right;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .middle-side .right-side .search-box input {
+    width: 428px;
+    height: 27px;
+    padding-bottom: 3px;
+    background-color: #f0f0f1;
+    border: none;
+    outline: none;
+  }
+
+  .middle-side .right-side .search-box ::placeholder {
+    color: #a0a0a0;
+    font-size: 12px;
+  }
+
+  /* سمت چپی سایت */
+
+  .middle-side .left-side {
+    width: 275px;
+    height: 44px;
+    padding: 0 16px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: 3px;
+  }
+
+  .bell-svg {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    flex-shrink: 0;
+    margin-left: 5px;
+  }
+
+  .middle-side .left-side .full-box-login {
+    width: 135px;
+    height: 40px;
+  }
+
+  .middle-side .left-side .full-box-login .sign-in {
+    width: 135px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: white;
+    border: 1px solid rgb(218, 218, 218);
+    font-weight: 500;
+    font-size: 12px;
+  }
+
+  .middle-side .left-side .full-box-login .sign-in .items-center {
+    padding: 0 15px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .middle-line {
+    width: 1px;
+    height: 24px;
+    background-color: #e0e0e2;
+    margin-left: 8px;
+    margin-right: 8px;
+    flex-shrink: 0;
+  }
+
+  /* سبد خرید */
+  .shopping-cart {
+    width: 40px;
+    height: 40px;
+  }
+
+  .middle-side .left-side .shopping-cart a {
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    display: flex;
+  }
+
+  /* باتم ساید هدر */
+  .bottom-side {
+    width: 100%;
+    height: 40px;
+    padding: 0 16px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e2;
+    padding-bottom: 4px;
+  }
+
+  /* ساید باتم سمت راستش  */
+  .bottom-side .bottom-right-side {
+    width: 900px;
+    height: 40px;
+  }
+
+  .bottom-side .bottom-right-side nav {
+    width: auto;
+    height: 40px;
+    display: flex;
+  }
+
+  /* منوی همبرگری */
+  .mega-menu {
+    width: 142px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    border: 2px solid transparent;
+    position: relative;
+    border: none;
+  }
+
+  .mega-menu::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f10000;
+    transition: width 0.3s ease-in-out;
+  }
+
+  .mega-menu:hover::after {
+    width: 100%;
+  }
+
+  .mega-menu:hover .mega-menu-items {
+    visibility: visible;
+    opacity: 1;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .hamburger-menu {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .hamburger-menu span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #3f4064;
+  }
+
+  /* visibility:hidden */
+
+  .mega-menu-items {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    margin-top: 2px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .mega-menu-items>ul {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    width: 100%;
+    max-height: calc(100vh - 210px);
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    direction: ltr;
+    border: 1px solid #dddddd;
+    background-color: #f0f0f1;
+  }
+
+  .mega-menu-items>ul>li {
+    display: flex;
+    justify-content: start;
+    padding: 5px 10px;
+    align-items: center;
+    flex-wrap: nowrap;
+    direction: rtl;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .mega-menu-items>ul>li:hover {
+    background-color: #fff;
+  }
+
+  .mega-menu-items>ul>li>a {
+    padding: 10px 0;
+    color: #3f4064;
+    font-size: 12px;
+    padding-right: 10px;
+  }
+
+  .mega-menu-items>ul>li:hover>a {
+    color: #f10000 !important;
+  }
+
+  .mega-menu-items>ul>li>ul {
+    flex-direction: column;
+    width: 900px;
+    max-width: min(900px, calc(100vw - 250px));
+    display: none;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    position: absolute;
+    top: 0;
+    right: 100%;
+    border: 1px solid #dddddd;
+    background-color: #fff;
+    padding: 20px;
+    max-height: calc(100vh - 210px);
+    overflow-y: auto;
+    overflow-x: auto;
+    box-sizing: border-box;
+  }
+
+  .mega-menu-items>ul>li:hover>ul {
+    display: flex;
+  }
+
+  .mega-menu-items>ul>li:first-child>ul {
+    display: flex;
+  }
+
+  .mega-menu-items>ul:hover>li:first-child>ul {
+    display: none;
+  }
+
+  .mega-menu-items>ul>li:first-child:hover>ul {
+    display: flex !important;
+  }
+
+  .mega-menu-items>ul>li>ul .child1-ul {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: start;
+    min-width: 220px;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+  .mega-menu-items>ul>li>ul .child1-ul>a {
+    color: #0d4485 !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    direction: rtl;
+    white-space: nowrap;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul {
+    display: flex;
+    direction: rtl;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul {
+    display: flex;
+    flex-flow: row nowrap;
+    direction: rtl;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li {
+    display: flex;
+    flex-flow: column nowrap;
+    direction: rtl;
+    position: relative;
+    min-width: 160px;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li>a {
+    color: #0c0c0c;
+    font-weight: 600;
+    padding: 4px 0;
+    align-items: center;
+    margin-bottom: 8px;
+    position: relative;
+    font-size: 14px !important;
+    line-height: 2.15;
+    direction: rtl;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li>a>span {
+    padding-right: 10px;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li>a::before {
+    content: "";
+    width: 2px;
+    height: 14px;
+    margin-left: 8px;
+    background-color: #ef4056;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li>ul {
+    display: flex;
+    flex-flow: column nowrap;
+  }
+
+  .mega-menu-items>ul>li>ul .child2-ul>ul>li>ul>li {
+    display: flex;
+  }
+
+  .mega-menu-items>ul>li>ul>li>ul>li .sub-title {
+    color: #0c0c0c;
+    font-weight: 600;
+    padding: 4px 0;
+    align-items: center;
+    margin-bottom: 8px;
+    position: relative;
+    font-size: 13px !important;
+    line-height: 2.15;
+    direction: rtl;
+    white-space: nowrap;
+    word-break: break-word;
+  }
+
+  .mega-menu-items>ul>li>ul>li>ul>li .sub-title>span {
+    padding-right: 10px;
+  }
+
+  .mega-menu-items>ul>li>ul>li>ul>li .sub-title::before {
+    content: "";
+    width: 2px;
+    height: 14px;
+    margin-left: 8px;
+    background-color: #ef4056;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .zir-menuha {
+    font-size: 12px;
+    line-height: 2.17;
+    color: #81858b;
+    padding: 4px 0px;
+    align-items: center;
+    display: flex;
+    white-space: nowrap;
+    word-break: break-word;
+  }
+
+  .mega-menu-items a:hover {
+    color: #f10000 !important;
+  }
+
+  /* 5 ایتم وسط  */
+  .bottom-side-5-items {
+    width: 585px;
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    font-size: 12px;
+    gap: 20px;
+  }
+
+  .bottom-side-5-items ul {
+    height: 100%;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .bottom-side-5-items ul li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side-5-items a {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+    color: rgb(98, 102, 109);
+    gap: 4px;
+    position: relative;
+  }
+
+  .bottom-side-5-items ul li::after {
+    content: '';
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #f10000;
+    transition: width 0.3s ease-in-out;
+  }
+
+  .bottom-side-5-items .item1 {
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side-5-items .item2 {
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side-5-items .item3 {
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side-5-items .item4 {
+    height: 40px;
+    width: auto;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side-5-items .item5 {
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  /* خط سمت راست */
+  .bottom-side .wonder-full {
+    border-right: 1px solid #e0e0e2;
+    padding-right: 10px;
+    height: 16px;
+  }
+
+  /* خط سمت چپ */
+  .bottom-side .digi-style {
+    border-left: 1px solid silver;
+    padding-left: 10px;
+    height: 16px;
+  }
+
+  /* در دیجی کالا بفروشید */
+  .bottom-side .last-item {
+    height: 40px;
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+  }
+
+  .bottom-side .last-item .in-digikala {
+    width: 108px;
+    height: 40px;
+    display: flex;
+    font-size: 12px;
+    flex-flow: row nowrap;
+    justify-content: start;
+    align-items: center;
+    color: rgb(98, 102, 109);
+  }
+
+  .location {
+    min-width: 120px;
+    width: auto;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(245, 127, 23, 0.07);
+    border-radius: 9999px;
+    padding: 4px 12px;
+  }
+
+  .location a {
+    display: flex;
+    gap: 5px;
+  }
+
+  .location p {
+    width: auto;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: rgb(245, 127, 23);
+  }
+
+  /* هاور ها */
+  /* هاور دستع بندی کالا */
+  .bottom-side-5-items ul li:hover::after {
+    width: 100%;
+  }
+
+  /* دیسپلی های نان */
+  .top-side {
+    display: none;
+  }
+
+  .countainer-header {
+    display: none;
+  }
+
+  .bottom-side-phone-tablet-full-box {
+    display: none;
+  }
+
+}

@@ -1,0 +1,35 @@
+.banner-after-dagh-tarin {
+  height: 252px;
+  gap: 8px;
+  display: flex;
+  margin: 20px 16px 0px 16px;
+  flex-flow: column nowrap;
+}
+.banner-after-dagh-tarin div {
+  width: 100%;
+  height: 252px;
+  display: flex;
+  gap: 8px;
+  flex-flow: row nowrap;
+}
+.banner-after-dagh-tarin div a {
+  border-radius: 8px;
+  width: 100%;
+  height: 252px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+.banner-after-dagh-tarin div a img {
+  width: 100%;
+  height: 252px;
+  display: inline-block;
+  overflow: hidden;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #0c0c0c12;
+}
+ .moshahede-bishtar{
+  display: none;
+ }

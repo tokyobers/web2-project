@@ -1,0 +1,13 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-family: iranyekanweb-regular;
+  /* outline: 1px solid rebeccapurple; */
+}
+@font-face {
+  font-family: iranyekanweb-regular;
+  src: url(../../fonts/iranyekanwebregular.b95439c1.26xpsrtw74cat.woff);
+}

@@ -1,0 +1,83 @@
+.top-text-mahboob-tarin {
+  width: 97%;
+  height: 25.2px;
+  display: flex;
+  gap: 2px;
+  margin: 30px 16px 0;
+}
+.top-text-mahboob-tarin div {
+  display: flex;
+  align-items: center;
+  width: 25px;
+  height: 25.2px;
+}
+.star-svg-mahboob {
+  width: 25px;
+  height: 25px;
+  display: flex;
+  margin-left: 10px;
+}
+.top-text-mahboob-tarin h5 {
+  margin-right: 3px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  color: black;
+  display: flex;
+  flex: 1;
+}
+.mahboob-swiper .swiper-slide {
+  width: auto;
+}
+.products-mahboob {
+  width: 100%;
+  height: fit-content;
+  overflow: hidden;
+}
+.mahboob-swiper{
+  padding: 0 8px !important;
+}
+.card-mahboob {
+  height: fit-content;
+  border-radius: 8px;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  padding-top: 10px;
+  align-items: center;
+  flex-shrink: 0;
+}
+.card-mahboob a {
+  width: 90px;
+  height: 124px;
+  border: 1px solid #f0f0f1;
+  border-radius: 8px;
+  overflow: hidden;
+  gap: 6px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+}
+.card-mahboob div {
+  width: 90px;
+  height: 90px;
+  padding: 6px;
+  background-color: #f0f0f1;
+}
+.card-mahboob img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.card-mahboob h4 {
+  width: 88px;
+  height: 19.8px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 19.8px;
+  color: #424750;
+  vertical-align: middle;
+  text-align: center;
+  padding: 0 8px;
+  overflow: hidden;
+}

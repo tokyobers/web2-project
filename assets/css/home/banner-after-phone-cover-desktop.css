@@ -1,0 +1,71 @@
+@media (min-width: 993px) and (max-width: 2000px) {
+    .banner-after-phone-cover {
+        width: 100%;
+        max-width: 1333.34px;
+        height: fit-content;
+        display: flex;
+        flex-flow: row nowrap;
+        gap: 15px;
+        margin: 0 auto 0 auto;
+        padding: 0 16px;
+    }
+
+
+    .item1-banner-after-phone-cover {
+        width: 50%;
+        height: 50%;
+        display: block;
+    }
+
+    .item1-banner-after-phone-cover div {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+    }
+
+    .item1-banner-after-phone-cover img {
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid rgb(196, 196, 196);
+        width: 100%;
+        display: inline-block;
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        border: none;
+    }
+
+    .item2-banner-after-phone-cover {
+        width: 50%;
+        height: 50%;
+        display: block;
+    }
+
+    .item2-banner-after-phone-cover div {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+    }
+
+    .item2-banner-after-phone-cover img {
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid rgb(196, 196, 196);
+        width: 100%;
+        display: inline-block;
+        position: relative;
+        overflow: hidden;
+        border-radius: 15px;
+        border: none;
+    }
+
+
+}
